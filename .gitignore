@@ -1,0 +1,63 @@
+# Unity Generated Folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# Unity Cache
+MemoryCaptures/
+sysinfo.txt
+
+# IDE / Editor
+.vscode/
+.idea/
+*.userprefs
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.booproj
+
+# OS Generated
+.DS_Store
+Thumbs.db
+
+# Unity Asset Store Tools
+AssetStoreTools*
+
+# Visual Studio Cache
+*.pidb
+*.sdf
+*.mdb
+*.opendb
+*.VC.db
+
+# Auto-generated Android / iOS
+.gradle/
+ExportedObj/
+*.apk
+*.aab
+*.unitypackage
+
+# Git LFS Safety
+*.psd
+*.png
+*.jpg
+*.jpeg
+*.tga
+*.fbx
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# Ignore Builds but keep Build folder
+Build/
+Build/*
+
+!Build/README.md
